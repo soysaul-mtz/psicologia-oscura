@@ -115,7 +115,7 @@ def instala():
     open(os.path.join(HB, "chrome.txt"), "w").write(c); ok(os.path.basename(c))
 
     paso("5/5 Skill de Claude y llave")
-    sk = os.path.join(os.path.expanduser("~"), ".claude", "skills", "psicologia-oscura"); os.makedirs(sk, exist_ok=True)
+    sk = os.path.join(os.environ.get("SKILLS_DIR") or os.path.join(os.path.expanduser("~"), ".claude", "skills"), "psicologia-oscura"); os.makedirs(sk, exist_ok=True)
     open(os.path.join(sk, "SKILL.md"), "w").write(open(os.path.join("skill", "SKILL.md")).read() + f"\n> Carpeta del motor: `{RAIZ}`. Todos los comandos se corren desde ahí: `./v <comando> <id>`.\n")
     ok("skill en " + sk)
     ok("llave de ElevenLabs guardada") if hay_llave() else aviso("todavía no hay llave de ElevenLabs. Claude: corre «sh instalar.sh llave» (INSTALAR.md, paso 4)")

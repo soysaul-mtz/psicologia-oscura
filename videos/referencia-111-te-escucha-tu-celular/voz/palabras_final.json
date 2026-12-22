@@ -1,0 +1,938 @@
+[
+{
+"texto": "Dijiste",
+"inicio": 0.0,
+"fin": 0.48,
+"pantalla": 0
+},
+{
+"texto": "«tenis»",
+"inicio": 0.54,
+"fin": 1.0,
+"pantalla": 0
+},
+{
+"texto": "en",
+"inicio": 1.04,
+"fin": 1.12,
+"pantalla": 0
+},
+{
+"texto": "voz",
+"inicio": 1.16,
+"fin": 1.28,
+"pantalla": 0
+},
+{
+"texto": "alta,",
+"inicio": 1.392,
+"fin": 1.84,
+"pantalla": 0
+},
+{
+"texto": "y",
+"inicio": 1.92,
+"fin": 2.0,
+"pantalla": 0
+},
+{
+"texto": "al",
+"inicio": 2.053,
+"fin": 2.16,
+"pantalla": 0
+},
+{
+"texto": "rato",
+"inicio": 2.2,
+"fin": 2.48,
+"pantalla": 0
+},
+{
+"texto": "te",
+"inicio": 2.507,
+"fin": 2.56,
+"pantalla": 0
+},
+{
+"texto": "salió",
+"inicio": 2.62,
+"fin": 2.88,
+"pantalla": 0
+},
+{
+"texto": "un",
+"inicio": 2.907,
+"fin": 2.96,
+"pantalla": 0
+},
+{
+"texto": "anuncio",
+"inicio": 2.987,
+"fin": 3.36,
+"pantalla": 0
+},
+{
+"texto": "de",
+"inicio": 3.387,
+"fin": 3.44,
+"pantalla": 0
+},
+{
+"texto": "tenis.",
+"inicio": 3.5,
+"fin": 4.16,
+"pantalla": 0
+},
+{
+"texto": "Y",
+"inicio": 4.32,
+"fin": 4.48,
+"pantalla": 0
+},
+{
+"texto": "juras",
+"inicio": 4.54,
+"fin": 4.96,
+"pantalla": 0
+},
+{
+"texto": "que",
+"inicio": 4.98,
+"fin": 5.04,
+"pantalla": 0
+},
+{
+"texto": "tu",
+"inicio": 5.093,
+"fin": 5.2,
+"pantalla": 0
+},
+{
+"texto": "celular",
+"inicio": 5.26,
+"fin": 5.68,
+"pantalla": 0
+},
+{
+"texto": "te",
+"inicio": 5.707,
+"fin": 5.76,
+"pantalla": 0
+},
+{
+"texto": "escucha.",
+"inicio": 5.8,
+"fin": 6.88,
+"pantalla": 0
+},
+{
+"texto": "Unos",
+"inicio": 7.067,
+"fin": 7.52,
+"pantalla": 1
+},
+{
+"texto": "investigadores",
+"inicio": 7.573,
+"fin": 8.24,
+"pantalla": 1
+},
+{
+"texto": "de",
+"inicio": 8.293,
+"fin": 8.4,
+"pantalla": 1
+},
+{
+"texto": "una",
+"inicio": 8.44,
+"fin": 8.56,
+"pantalla": 1
+},
+{
+"texto": "universidad",
+"inicio": 8.61,
+"fin": 9.12,
+"pantalla": 1
+},
+{
+"texto": "de",
+"inicio": 9.147,
+"fin": 9.2,
+"pantalla": 1
+},
+{
+"texto": "Boston",
+"inicio": 9.269,
+"fin": 9.68,
+"pantalla": 1
+},
+{
+"texto": "quisieron",
+"inicio": 9.728,
+"fin": 10.08,
+"pantalla": 1
+},
+{
+"texto": "comprobarlo.",
+"inicio": 10.12,
+"fin": 10.96,
+"pantalla": 1
+},
+{
+"texto": "Juntaron",
+"inicio": 11.08,
+"fin": 11.68,
+"pantalla": 1
+},
+{
+"texto": "más",
+"inicio": 11.72,
+"fin": 11.84,
+"pantalla": 1
+},
+{
+"texto": "de",
+"inicio": 11.893,
+"fin": 12.0,
+"pantalla": 1
+},
+{
+"texto": "diecisiete",
+"inicio": 12.06,
+"fin": 12.56,
+"pantalla": 1
+},
+{
+"texto": "mil",
+"inicio": 12.62,
+"fin": 12.8,
+"pantalla": 1
+},
+{
+"texto": "aplicaciones,",
+"inicio": 12.853,
+"fin": 13.72,
+"pantalla": 1
+},
+{
+"texto": "y",
+"inicio": 13.74,
+"fin": 13.76,
+"pantalla": 1
+},
+{
+"texto": "pasaron",
+"inicio": 13.82,
+"fin": 14.16,
+"pantalla": 1
+},
+{
+"texto": "un",
+"inicio": 14.187,
+"fin": 14.24,
+"pantalla": 1
+},
+{
+"texto": "año",
+"inicio": 14.38,
+"fin": 14.8,
+"pantalla": 1
+},
+{
+"texto": "revisando",
+"inicio": 14.867,
+"fin": 15.44,
+"pantalla": 1
+},
+{
+"texto": "qué",
+"inicio": 15.488,
+"fin": 15.632,
+"pantalla": 1
+},
+{
+"texto": "mandaba",
+"inicio": 15.68,
+"fin": 16.08,
+"pantalla": 1
+},
+{
+"texto": "cada",
+"inicio": 16.133,
+"fin": 16.293,
+"pantalla": 1
+},
+{
+"texto": "una",
+"inicio": 16.32,
+"fin": 16.56,
+"pantalla": 1
+},
+{
+"texto": "hacia",
+"inicio": 16.64,
+"fin": 17.52,
+"pantalla": 1
+},
+{
+"texto": "afuera.",
+"inicio": 17.6,
+"fin": 17.86,
+"pantalla": 1
+},
+{
+"texto": "Buscaban",
+"inicio": 17.92,
+"fin": 18.4,
+"pantalla": 2
+},
+{
+"texto": "una",
+"inicio": 18.48,
+"fin": 18.68,
+"pantalla": 2
+},
+{
+"texto": "sola",
+"inicio": 18.8,
+"fin": 19.156,
+"pantalla": 2
+},
+{
+"texto": "cosa:",
+"inicio": 19.215,
+"fin": 19.505,
+"pantalla": 2
+},
+{
+"texto": "una",
+"inicio": 19.564,
+"fin": 19.72,
+"pantalla": 2
+},
+{
+"texto": "aplicación",
+"inicio": 19.76,
+"fin": 20.24,
+"pantalla": 2
+},
+{
+"texto": "que",
+"inicio": 20.28,
+"fin": 20.373,
+"pantalla": 2
+},
+{
+"texto": "prendiera",
+"inicio": 20.4,
+"fin": 20.92,
+"pantalla": 2
+},
+{
+"texto": "el",
+"inicio": 20.96,
+"fin": 21.04,
+"pantalla": 2
+},
+{
+"texto": "micrófono",
+"inicio": 21.08,
+"fin": 21.6,
+"pantalla": 2
+},
+{
+"texto": "sin",
+"inicio": 21.68,
+"fin": 22.32,
+"pantalla": 2
+},
+{
+"texto": "avisarte.",
+"inicio": 22.4,
+"fin": 22.8,
+"pantalla": 2
+},
+{
+"texto": "¿Y",
+"inicio": 22.853,
+"fin": 22.96,
+"pantalla": 3
+},
+{
+"texto": "sabes",
+"inicio": 23.0,
+"fin": 23.28,
+"pantalla": 3
+},
+{
+"texto": "cuántas",
+"inicio": 23.34,
+"fin": 23.68,
+"pantalla": 3
+},
+{
+"texto": "encontraron",
+"inicio": 23.733,
+"fin": 24.217,
+"pantalla": 3
+},
+{
+"texto": "en",
+"inicio": 24.274,
+"fin": 24.389,
+"pantalla": 3
+},
+{
+"texto": "toda",
+"inicio": 24.446,
+"fin": 25.088,
+"pantalla": 3
+},
+{
+"texto": "la",
+"inicio": 25.176,
+"fin": 25.352,
+"pantalla": 3
+},
+{
+"texto": "prueba?",
+"inicio": 25.44,
+"fin": 26.352,
+"pantalla": 3
+},
+{
+"texto": "Ninguna.",
+"inicio": 26.416,
+"fin": 26.83,
+"pantalla": 3
+},
+{
+"texto": "Pero",
+"inicio": 26.88,
+"fin": 27.04,
+"pantalla": 4
+},
+{
+"texto": "encontraron",
+"inicio": 27.088,
+"fin": 28.107,
+"pantalla": 4
+},
+{
+"texto": "otra",
+"inicio": 28.213,
+"fin": 28.48,
+"pantalla": 4
+},
+{
+"texto": "cosa.",
+"inicio": 28.537,
+"fin": 28.823,
+"pantalla": 4
+},
+{
+"texto": "Aplicaciones",
+"inicio": 28.88,
+"fin": 29.42,
+"pantalla": 4
+},
+{
+"texto": "que",
+"inicio": 29.48,
+"fin": 29.653,
+"pantalla": 4
+},
+{
+"texto": "le",
+"inicio": 29.707,
+"fin": 29.813,
+"pantalla": 4
+},
+{
+"texto": "tomaban",
+"inicio": 29.867,
+"fin": 30.249,
+"pantalla": 4
+},
+{
+"texto": "fotos",
+"inicio": 30.338,
+"fin": 30.782,
+"pantalla": 4
+},
+{
+"texto": "a",
+"inicio": 30.871,
+"fin": 30.96,
+"pantalla": 4
+},
+{
+"texto": "tu",
+"inicio": 31.0,
+"fin": 31.04,
+"pantalla": 4
+},
+{
+"texto": "pantalla.",
+"inicio": 31.12,
+"fin": 31.947,
+"pantalla": 4
+},
+{
+"texto": "Y",
+"inicio": 31.973,
+"fin": 32.0,
+"pantalla": 4
+},
+{
+"texto": "video.",
+"inicio": 32.053,
+"fin": 32.352,
+"pantalla": 4
+},
+{
+"texto": "Y",
+"inicio": 32.4,
+"fin": 32.44,
+"pantalla": 4
+},
+{
+"texto": "se",
+"inicio": 32.48,
+"fin": 32.56,
+"pantalla": 4
+},
+{
+"texto": "lo",
+"inicio": 32.6,
+"fin": 32.688,
+"pantalla": 4
+},
+{
+"texto": "mandaban",
+"inicio": 32.736,
+"fin": 33.23,
+"pantalla": 4
+},
+{
+"texto": "a",
+"inicio": 33.3,
+"fin": 33.37,
+"pantalla": 4
+},
+{
+"texto": "otra",
+"inicio": 33.44,
+"fin": 34.18,
+"pantalla": 4
+},
+{
+"texto": "empresa.",
+"inicio": 34.4,
+"fin": 34.8,
+"pantalla": 4
+},
+{
+"texto": "Una",
+"inicio": 34.86,
+"fin": 35.04,
+"pantalla": 5
+},
+{
+"texto": "era",
+"inicio": 35.088,
+"fin": 35.232,
+"pantalla": 5
+},
+{
+"texto": "una",
+"inicio": 35.28,
+"fin": 35.4,
+"pantalla": 5
+},
+{
+"texto": "app",
+"inicio": 35.44,
+"fin": 35.577,
+"pantalla": 5
+},
+{
+"texto": "para",
+"inicio": 35.634,
+"fin": 35.863,
+"pantalla": 5
+},
+{
+"texto": "pedir",
+"inicio": 35.92,
+"fin": 36.496,
+"pantalla": 5
+},
+{
+"texto": "comida.",
+"inicio": 36.56,
+"fin": 36.862,
+"pantalla": 5
+},
+{
+"texto": "Grababa",
+"inicio": 36.924,
+"fin": 37.36,
+"pantalla": 5
+},
+{
+"texto": "la",
+"inicio": 37.413,
+"fin": 37.52,
+"pantalla": 5
+},
+{
+"texto": "pantalla",
+"inicio": 37.573,
+"fin": 38.0,
+"pantalla": 5
+},
+{
+"texto": "justo",
+"inicio": 38.04,
+"fin": 38.24,
+"pantalla": 5
+},
+{
+"texto": "donde",
+"inicio": 38.32,
+"fin": 38.56,
+"pantalla": 5
+},
+{
+"texto": "escribías",
+"inicio": 38.6,
+"fin": 39.28,
+"pantalla": 5
+},
+{
+"texto": "tus",
+"inicio": 39.36,
+"fin": 39.66,
+"pantalla": 5
+},
+{
+"texto": "datos.",
+"inicio": 39.76,
+"fin": 40.0,
+"pantalla": 5
+},
+{
+"texto": "O",
+"inicio": 40.04,
+"fin": 40.08,
+"pantalla": 6
+},
+{
+"texto": "sea:",
+"inicio": 40.133,
+"fin": 40.427,
+"pantalla": 6
+},
+{
+"texto": "lo",
+"inicio": 40.52,
+"fin": 40.707,
+"pantalla": 6
+},
+{
+"texto": "que",
+"inicio": 40.8,
+"fin": 40.933,
+"pantalla": 6
+},
+{
+"texto": "escribes,",
+"inicio": 40.96,
+"fin": 41.72,
+"pantalla": 6
+},
+{
+"texto": "lo",
+"inicio": 41.76,
+"fin": 41.84,
+"pantalla": 6
+},
+{
+"texto": "que",
+"inicio": 41.867,
+"fin": 41.973,
+"pantalla": 6
+},
+{
+"texto": "ves,",
+"inicio": 42.027,
+"fin": 42.26,
+"pantalla": 6
+},
+{
+"texto": "dónde",
+"inicio": 42.32,
+"fin": 43.36,
+"pantalla": 6
+},
+{
+"texto": "le",
+"inicio": 43.6,
+"fin": 43.653,
+"pantalla": 6
+},
+{
+"texto": "picas.",
+"inicio": 43.68,
+"fin": 43.84,
+"pantalla": 6
+},
+{
+"texto": "¿Y",
+"inicio": 43.88,
+"fin": 43.96,
+"pantalla": 7
+},
+{
+"texto": "entonces",
+"inicio": 44.0,
+"fin": 44.3,
+"pantalla": 7
+},
+{
+"texto": "por",
+"inicio": 44.36,
+"fin": 44.52,
+"pantalla": 7
+},
+{
+"texto": "qué",
+"inicio": 44.56,
+"fin": 44.64,
+"pantalla": 7
+},
+{
+"texto": "te",
+"inicio": 44.693,
+"fin": 44.8,
+"pantalla": 7
+},
+{
+"texto": "salió",
+"inicio": 44.848,
+"fin": 45.067,
+"pantalla": 7
+},
+{
+"texto": "el",
+"inicio": 45.093,
+"fin": 45.2,
+"pantalla": 7
+},
+{
+"texto": "anuncio",
+"inicio": 45.28,
+"fin": 46.02,
+"pantalla": 7
+},
+{
+"texto": "de",
+"inicio": 46.09,
+"fin": 46.187,
+"pantalla": 7
+},
+{
+"texto": "tenis?",
+"inicio": 46.213,
+"fin": 46.384,
+"pantalla": 7
+},
+{
+"texto": "Porque",
+"inicio": 46.416,
+"fin": 46.693,
+"pantalla": 7
+},
+{
+"texto": "no",
+"inicio": 46.747,
+"fin": 46.84,
+"pantalla": 7
+},
+{
+"texto": "hace",
+"inicio": 46.88,
+"fin": 47.28,
+"pantalla": 7
+},
+{
+"texto": "falta",
+"inicio": 47.44,
+"fin": 47.7,
+"pantalla": 7
+},
+{
+"texto": "oírte.",
+"inicio": 47.75,
+"fin": 48.08,
+"pantalla": 7
+},
+{
+"texto": "Tu",
+"inicio": 48.16,
+"fin": 48.288,
+"pantalla": 7
+},
+{
+"texto": "celular",
+"inicio": 48.336,
+"fin": 48.667,
+"pantalla": 7
+},
+{
+"texto": "ya",
+"inicio": 48.693,
+"fin": 48.76,
+"pantalla": 7
+},
+{
+"texto": "sabe",
+"inicio": 48.8,
+"fin": 48.96,
+"pantalla": 7
+},
+{
+"texto": "dónde",
+"inicio": 49.06,
+"fin": 49.46,
+"pantalla": 7
+},
+{
+"texto": "estuviste,",
+"inicio": 49.48,
+"fin": 50.24,
+"pantalla": 7
+},
+{
+"texto": "qué",
+"inicio": 50.32,
+"fin": 50.44,
+"pantalla": 7
+},
+{
+"texto": "buscaste",
+"inicio": 50.48,
+"fin": 50.88,
+"pantalla": 7
+},
+{
+"texto": "y",
+"inicio": 50.96,
+"fin": 51.04,
+"pantalla": 7
+},
+{
+"texto": "qué",
+"inicio": 51.12,
+"fin": 51.573,
+"pantalla": 7
+},
+{
+"texto": "compraste.",
+"inicio": 51.667,
+"fin": 52.28,
+"pantalla": 7
+},
+{
+"texto": "No",
+"inicio": 52.32,
+"fin": 52.4,
+"pantalla": 8
+},
+{
+"texto": "encontraron",
+"inicio": 52.42,
+"fin": 52.88,
+"pantalla": 8
+},
+{
+"texto": "que",
+"inicio": 52.96,
+"fin": 53.4,
+"pantalla": 8
+},
+{
+"texto": "te",
+"inicio": 53.493,
+"fin": 53.68,
+"pantalla": 8
+},
+{
+"texto": "escuche.",
+"inicio": 53.728,
+"fin": 54.24,
+"pantalla": 8
+},
+{
+"texto": "Encontraron",
+"inicio": 54.26,
+"fin": 54.693,
+"pantalla": 8
+},
+{
+"texto": "que",
+"inicio": 54.76,
+"fin": 54.96,
+"pantalla": 8
+},
+{
+"texto": "te",
+"inicio": 55.04,
+"fin": 55.2,
+"pantalla": 8
+},
+{
+"texto": "ve",
+"inicio": 55.5,
+"fin": 56.06,
+"pantalla": 8
+},
+{
+"texto": "escribir.",
+"inicio": 56.1,
+"fin": 56.42,
+"pantalla": 8
+},
+{
+"texto": "¿Cuántas",
+"inicio": 56.46,
+"fin": 56.883,
+"pantalla": 9
+},
+{
+"texto": "aplicaciones",
+"inicio": 56.94,
+"fin": 57.46,
+"pantalla": 9
+},
+{
+"texto": "tienes",
+"inicio": 57.52,
+"fin": 57.793,
+"pantalla": 9
+},
+{
+"texto": "abiertas",
+"inicio": 57.847,
+"fin": 58.7,
+"pantalla": 9
+},
+{
+"texto": "ahorita?",
+"inicio": 58.7,
+"fin": 58.7,
+"pantalla": 9
+}
+]

@@ -1,0 +1,9 @@
+{
+  "nombre": "JARVIS MX · Ágil (más grave)",
+  "voice_id": "WSzfGuMdlfyh0sd4viXV",
+  "modelo": "eleven_v3",
+  "ajustes": {
+    "stability": 0.5
+  },
+  "tono": 0.905
+}

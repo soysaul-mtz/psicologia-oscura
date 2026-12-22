@@ -1,0 +1,69 @@
+{
+  "titulo": "Decir gracias cuesta millones",
+  "serie": "Cómo funciona la IA",
+  "pantallas": [
+    {
+      "id": "gancho",
+      "voz": "Decirle por favor y gracias a ChatGPT cuesta decenas de millones de dólares, y no lo digo yo, lo dijo Sam Altman, el director de OpenAI.",
+      "parte": 1
+    },
+    {
+      "id": "pregunta",
+      "voz": "¿Y por qué cuesta tanto, si son dos palabras?",
+      "parte": 1
+    },
+    {
+      "id": "tokens",
+      "voz": "Porque ChatGPT no lee palabras, lee pedacitos, y cada pedacito pone a trabajar computadoras que gastan luz.",
+      "parte": 1
+    },
+    {
+      "id": "horno",
+      "voz": "Un solo mensaje gasta lo que un horno prendido un segundo. Suena a nada, pero son dos mil quinientos millones de mensajes al día.",
+      "parte": 2
+    },
+    {
+      "id": "cita",
+      "voz": "¿Y sabes qué contestó cuando le preguntaron cuánto pierde por eso? Que es dinero bien gastado, porque nunca se sabe.",
+      "parte": 2
+    },
+    {
+      "id": "filtro",
+      "voz": "Y aquí está lo que casi nadie ve: lo caro no es el gracias. Lo caro es cuando tu equipo le pide hazme un post, sale algo genérico, y se lo vuelven a pedir cinco veces.",
+      "parte": 3
+    },
+    {
+      "id": "noimporta",
+      "voz": "No importa si es para tu contenido, para tus clientes o para tu negocio, cada vuelta es tiempo que nadie te regresa.",
+      "parte": 3
+    },
+    {
+      "id": "golpe",
+      "voz": "Ser amable con la IA no sale caro. No saber pedirle, sí.",
+      "parte": 3
+    },
+    {
+      "id": "cierre",
+      "voz": "Así que síguele diciendo gracias, y si quieres aprender a usar la IA en tu negocio, sígueme.",
+      "parte": 3
+    }
+  ],
+  "sfx_pico_db": -16,
+  "archivo": "por-favor-y-gracias.mp4",
+  "voz": {
+    "nombre": "JARVIS MX · Ágil (más grave)",
+    "voice_id": "WSzfGuMdlfyh0sd4viXV",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.5
+    },
+    "tono": 0.905
+  },
+  "musica_inicio": 29.0,
+  "musica": "God Particle - Out of Flux (Artlist)",
+  "portada": [
+    "Decir gracias",
+    "cuesta millones."
+  ],
+  "id": "_plantilla"
+}

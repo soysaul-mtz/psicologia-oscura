@@ -1,0 +1,914 @@
+[
+{
+"texto": "¿Por",
+"inicio": 0.0,
+"fin": 0.154,
+"pantalla": 0
+},
+{
+"texto": "qué",
+"inicio": 0.192,
+"fin": 0.308,
+"pantalla": 0
+},
+{
+"texto": "siempre",
+"inicio": 0.346,
+"fin": 0.615,
+"pantalla": 0
+},
+{
+"texto": "terminas",
+"inicio": 0.66,
+"fin": 1.0,
+"pantalla": 0
+},
+{
+"texto": "haciendo",
+"inicio": 1.035,
+"fin": 1.308,
+"pantalla": 0
+},
+{
+"texto": "el",
+"inicio": 1.334,
+"fin": 1.385,
+"pantalla": 0
+},
+{
+"texto": "trabajo",
+"inicio": 1.433,
+"fin": 1.769,
+"pantalla": 0
+},
+{
+"texto": "de",
+"inicio": 1.795,
+"fin": 1.846,
+"pantalla": 0
+},
+{
+"texto": "los",
+"inicio": 1.885,
+"fin": 2.0,
+"pantalla": 0
+},
+{
+"texto": "demás?",
+"inicio": 2.038,
+"fin": 2.808,
+"pantalla": 0
+},
+{
+"texto": "No",
+"inicio": 2.82,
+"fin": 2.846,
+"pantalla": 0
+},
+{
+"texto": "es",
+"inicio": 2.897,
+"fin": 3.0,
+"pantalla": 0
+},
+{
+"texto": "porque",
+"inicio": 3.033,
+"fin": 3.231,
+"pantalla": 0
+},
+{
+"texto": "seas",
+"inicio": 3.277,
+"fin": 3.462,
+"pantalla": 0
+},
+{
+"texto": "buena",
+"inicio": 3.512,
+"fin": 3.769,
+"pantalla": 0
+},
+{
+"texto": "persona.",
+"inicio": 3.856,
+"fin": 4.538,
+"pantalla": 0
+},
+{
+"texto": "Es",
+"inicio": 4.564,
+"fin": 4.615,
+"pantalla": 0
+},
+{
+"texto": "porque",
+"inicio": 4.66,
+"fin": 4.923,
+"pantalla": 0
+},
+{
+"texto": "te",
+"inicio": 4.974,
+"fin": 5.077,
+"pantalla": 0
+},
+{
+"texto": "entrenaron",
+"inicio": 5.132,
+"fin": 5.692,
+"pantalla": 0
+},
+{
+"texto": "para",
+"inicio": 5.738,
+"fin": 5.923,
+"pantalla": 0
+},
+{
+"texto": "decir",
+"inicio": 5.962,
+"fin": 6.154,
+"pantalla": 0
+},
+{
+"texto": "que",
+"inicio": 6.192,
+"fin": 6.308,
+"pantalla": 0
+},
+{
+"texto": "sí.",
+"inicio": 6.385,
+"fin": 6.615,
+"pantalla": 0
+},
+{
+"texto": "En",
+"inicio": 6.885,
+"fin": 7.5,
+"pantalla": 1
+},
+{
+"texto": "mil",
+"inicio": 7.519,
+"fin": 7.577,
+"pantalla": 1
+},
+{
+"texto": "novecientos",
+"inicio": 7.628,
+"fin": 8.115,
+"pantalla": 1
+},
+{
+"texto": "sesenta",
+"inicio": 8.173,
+"fin": 8.5,
+"pantalla": 1
+},
+{
+"texto": "y",
+"inicio": 8.538,
+"fin": 8.577,
+"pantalla": 1
+},
+{
+"texto": "seis,",
+"inicio": 8.685,
+"fin": 9.154,
+"pantalla": 1
+},
+{
+"texto": "unos",
+"inicio": 9.162,
+"fin": 9.192,
+"pantalla": 1
+},
+{
+"texto": "psicólogos",
+"inicio": 9.218,
+"fin": 9.654,
+"pantalla": 1
+},
+{
+"texto": "de",
+"inicio": 9.68,
+"fin": 9.731,
+"pantalla": 1
+},
+{
+"texto": "Stanford",
+"inicio": 9.782,
+"fin": 10.192,
+"pantalla": 1
+},
+{
+"texto": "tocaron",
+"inicio": 10.243,
+"fin": 10.577,
+"pantalla": 1
+},
+{
+"texto": "puertas",
+"inicio": 10.603,
+"fin": 10.885,
+"pantalla": 1
+},
+{
+"texto": "en",
+"inicio": 10.936,
+"fin": 11.038,
+"pantalla": 1
+},
+{
+"texto": "California.",
+"inicio": 11.087,
+"fin": 11.654,
+"pantalla": 1
+},
+{
+"texto": "Le",
+"inicio": 11.859,
+"fin": 12.269,
+"pantalla": 2
+},
+{
+"texto": "pedían",
+"inicio": 12.308,
+"fin": 12.577,
+"pantalla": 2
+},
+{
+"texto": "a",
+"inicio": 12.615,
+"fin": 12.654,
+"pantalla": 2
+},
+{
+"texto": "la",
+"inicio": 12.68,
+"fin": 12.731,
+"pantalla": 2
+},
+{
+"texto": "gente",
+"inicio": 12.782,
+"fin": 13.038,
+"pantalla": 2
+},
+{
+"texto": "poner",
+"inicio": 13.077,
+"fin": 13.269,
+"pantalla": 2
+},
+{
+"texto": "en",
+"inicio": 13.32,
+"fin": 13.423,
+"pantalla": 2
+},
+{
+"texto": "su",
+"inicio": 13.449,
+"fin": 13.5,
+"pantalla": 2
+},
+{
+"texto": "jardín",
+"inicio": 13.577,
+"fin": 13.962,
+"pantalla": 2
+},
+{
+"texto": "un",
+"inicio": 14.012,
+"fin": 14.115,
+"pantalla": 2
+},
+{
+"texto": "letrero",
+"inicio": 14.192,
+"fin": 14.577,
+"pantalla": 2
+},
+{
+"texto": "enorme",
+"inicio": 14.643,
+"fin": 15.038,
+"pantalla": 2
+},
+{
+"texto": "y",
+"inicio": 15.077,
+"fin": 15.115,
+"pantalla": 2
+},
+{
+"texto": "feo.",
+"inicio": 15.192,
+"fin": 15.769,
+"pantalla": 2
+},
+{
+"texto": "Aceptaron",
+"inicio": 15.904,
+"fin": 16.5,
+"pantalla": 3
+},
+{
+"texto": "diecisiete",
+"inicio": 16.558,
+"fin": 17.192,
+"pantalla": 3
+},
+{
+"texto": "de",
+"inicio": 17.218,
+"fin": 17.269,
+"pantalla": 3
+},
+{
+"texto": "cada",
+"inicio": 17.315,
+"fin": 17.5,
+"pantalla": 3
+},
+{
+"texto": "cien.",
+"inicio": 17.538,
+"fin": 18.077,
+"pantalla": 3
+},
+{
+"texto": "Pero",
+"inicio": 18.131,
+"fin": 18.346,
+"pantalla": 4
+},
+{
+"texto": "a",
+"inicio": 18.385,
+"fin": 18.423,
+"pantalla": 4
+},
+{
+"texto": "otras",
+"inicio": 18.462,
+"fin": 18.654,
+"pantalla": 4
+},
+{
+"texto": "casas,",
+"inicio": 18.731,
+"fin": 19.192,
+"pantalla": 4
+},
+{
+"texto": "dos",
+"inicio": 19.231,
+"fin": 19.346,
+"pantalla": 4
+},
+{
+"texto": "semanas",
+"inicio": 19.394,
+"fin": 19.731,
+"pantalla": 4
+},
+{
+"texto": "antes,",
+"inicio": 19.782,
+"fin": 20.039,
+"pantalla": 4
+},
+{
+"texto": "les",
+"inicio": 20.135,
+"fin": 20.423,
+"pantalla": 4
+},
+{
+"texto": "habían",
+"inicio": 20.462,
+"fin": 20.731,
+"pantalla": 4
+},
+{
+"texto": "pedido",
+"inicio": 20.775,
+"fin": 21.038,
+"pantalla": 4
+},
+{
+"texto": "algo",
+"inicio": 21.085,
+"fin": 21.269,
+"pantalla": 4
+},
+{
+"texto": "ridículo:",
+"inicio": 21.327,
+"fin": 22.077,
+"pantalla": 4
+},
+{
+"texto": "un",
+"inicio": 22.141,
+"fin": 22.269,
+"pantalla": 4
+},
+{
+"texto": "letrerito",
+"inicio": 22.32,
+"fin": 22.885,
+"pantalla": 4
+},
+{
+"texto": "chiquito",
+"inicio": 22.911,
+"fin": 23.269,
+"pantalla": 4
+},
+{
+"texto": "para",
+"inicio": 23.3,
+"fin": 23.423,
+"pantalla": 4
+},
+{
+"texto": "la",
+"inicio": 23.449,
+"fin": 23.5,
+"pantalla": 4
+},
+{
+"texto": "ventana.",
+"inicio": 23.558,
+"fin": 24.231,
+"pantalla": 4
+},
+{
+"texto": "Con",
+"inicio": 24.298,
+"fin": 24.5,
+"pantalla": 5
+},
+{
+"texto": "esas",
+"inicio": 24.546,
+"fin": 24.731,
+"pantalla": 5
+},
+{
+"texto": "casas,",
+"inicio": 24.788,
+"fin": 25.346,
+"pantalla": 5
+},
+{
+"texto": "el",
+"inicio": 25.372,
+"fin": 25.423,
+"pantalla": 5
+},
+{
+"texto": "letrero",
+"inicio": 25.474,
+"fin": 25.808,
+"pantalla": 5
+},
+{
+"texto": "gigante",
+"inicio": 25.865,
+"fin": 26.192,
+"pantalla": 5
+},
+{
+"texto": "lo",
+"inicio": 26.218,
+"fin": 26.269,
+"pantalla": 5
+},
+{
+"texto": "aceptaron",
+"inicio": 26.334,
+"fin": 26.885,
+"pantalla": 5
+},
+{
+"texto": "setenta",
+"inicio": 26.942,
+"fin": 27.346,
+"pantalla": 5
+},
+{
+"texto": "y",
+"inicio": 27.423,
+"fin": 27.5,
+"pantalla": 5
+},
+{
+"texto": "seis",
+"inicio": 27.562,
+"fin": 27.808,
+"pantalla": 5
+},
+{
+"texto": "de",
+"inicio": 27.834,
+"fin": 27.885,
+"pantalla": 5
+},
+{
+"texto": "cada",
+"inicio": 27.931,
+"fin": 28.115,
+"pantalla": 5
+},
+{
+"texto": "cien.",
+"inicio": 28.154,
+"fin": 28.769,
+"pantalla": 5
+},
+{
+"texto": "Se",
+"inicio": 28.885,
+"fin": 29.115,
+"pantalla": 6
+},
+{
+"texto": "llama",
+"inicio": 29.166,
+"fin": 29.423,
+"pantalla": 6
+},
+{
+"texto": "«el",
+"inicio": 29.462,
+"fin": 29.577,
+"pantalla": 6
+},
+{
+"texto": "pie",
+"inicio": 29.615,
+"fin": 29.731,
+"pantalla": 6
+},
+{
+"texto": "en",
+"inicio": 29.757,
+"fin": 29.808,
+"pantalla": 6
+},
+{
+"texto": "la",
+"inicio": 29.859,
+"fin": 29.962,
+"pantalla": 6
+},
+{
+"texto": "puerta».",
+"inicio": 29.988,
+"fin": 30.423,
+"pantalla": 6
+},
+{
+"texto": "Después",
+"inicio": 30.558,
+"fin": 31.115,
+"pantalla": 6
+},
+{
+"texto": "del",
+"inicio": 31.154,
+"fin": 31.269,
+"pantalla": 6
+},
+{
+"texto": "primer",
+"inicio": 31.302,
+"fin": 31.5,
+"pantalla": 6
+},
+{
+"texto": "sí,",
+"inicio": 31.628,
+"fin": 31.962,
+"pantalla": 6
+},
+{
+"texto": "te",
+"inicio": 31.987,
+"fin": 32.038,
+"pantalla": 6
+},
+{
+"texto": "ves",
+"inicio": 32.077,
+"fin": 32.192,
+"pantalla": 6
+},
+{
+"texto": "como",
+"inicio": 32.238,
+"fin": 32.423,
+"pantalla": 6
+},
+{
+"texto": "alguien",
+"inicio": 32.462,
+"fin": 32.731,
+"pantalla": 6
+},
+{
+"texto": "que",
+"inicio": 32.769,
+"fin": 32.885,
+"pantalla": 6
+},
+{
+"texto": "ayuda,",
+"inicio": 32.974,
+"fin": 33.462,
+"pantalla": 6
+},
+{
+"texto": "y",
+"inicio": 33.481,
+"fin": 33.5,
+"pantalla": 6
+},
+{
+"texto": "no",
+"inicio": 33.551,
+"fin": 33.654,
+"pantalla": 6
+},
+{
+"texto": "quieres",
+"inicio": 33.692,
+"fin": 33.962,
+"pantalla": 6
+},
+{
+"texto": "contradecirte.",
+"inicio": 34.01,
+"fin": 34.808,
+"pantalla": 6
+},
+{
+"texto": "En",
+"inicio": 35.077,
+"fin": 35.795,
+"pantalla": 7
+},
+{
+"texto": "el",
+"inicio": 35.821,
+"fin": 35.872,
+"pantalla": 7
+},
+{
+"texto": "trabajo",
+"inicio": 35.92,
+"fin": 36.257,
+"pantalla": 7
+},
+{
+"texto": "empieza",
+"inicio": 36.295,
+"fin": 36.641,
+"pantalla": 7
+},
+{
+"texto": "con",
+"inicio": 36.776,
+"fin": 37.18,
+"pantalla": 7
+},
+{
+"texto": "«nomás",
+"inicio": 37.238,
+"fin": 37.487,
+"pantalla": 7
+},
+{
+"texto": "revísame",
+"inicio": 37.526,
+"fin": 37.872,
+"pantalla": 7
+},
+{
+"texto": "esto»,",
+"inicio": 37.934,
+"fin": 38.181,
+"pantalla": 7
+},
+{
+"texto": "luego",
+"inicio": 38.295,
+"fin": 38.872,
+"pantalla": 7
+},
+{
+"texto": "«cúbreme",
+"inicio": 38.911,
+"fin": 39.257,
+"pantalla": 7
+},
+{
+"texto": "hoy»,",
+"inicio": 39.295,
+"fin": 39.68,
+"pantalla": 7
+},
+{
+"texto": "y",
+"inicio": 39.814,
+"fin": 39.949,
+"pantalla": 7
+},
+{
+"texto": "un",
+"inicio": 39.975,
+"fin": 40.026,
+"pantalla": 7
+},
+{
+"texto": "día",
+"inicio": 40.141,
+"fin": 40.488,
+"pantalla": 7
+},
+{
+"texto": "ya",
+"inicio": 40.538,
+"fin": 40.641,
+"pantalla": 7
+},
+{
+"texto": "es",
+"inicio": 40.667,
+"fin": 40.718,
+"pantalla": 7
+},
+{
+"texto": "tu",
+"inicio": 40.769,
+"fin": 40.872,
+"pantalla": 7
+},
+{
+"texto": "chamba.",
+"inicio": 40.898,
+"fin": 41.334,
+"pantalla": 7
+},
+{
+"texto": "Cuando",
+"inicio": 41.443,
+"fin": 42.103,
+"pantalla": 8
+},
+{
+"texto": "te",
+"inicio": 42.129,
+"fin": 42.18,
+"pantalla": 8
+},
+{
+"texto": "pidan",
+"inicio": 42.218,
+"fin": 42.411,
+"pantalla": 8
+},
+{
+"texto": "algo",
+"inicio": 42.457,
+"fin": 42.641,
+"pantalla": 8
+},
+{
+"texto": "chiquito,",
+"inicio": 42.667,
+"fin": 43.257,
+"pantalla": 8
+},
+{
+"texto": "no",
+"inicio": 43.283,
+"fin": 43.334,
+"pantalla": 8
+},
+{
+"texto": "te",
+"inicio": 43.36,
+"fin": 43.411,
+"pantalla": 8
+},
+{
+"texto": "preguntes",
+"inicio": 43.468,
+"fin": 43.949,
+"pantalla": 8
+},
+{
+"texto": "si",
+"inicio": 43.975,
+"fin": 44.026,
+"pantalla": 8
+},
+{
+"texto": "es",
+"inicio": 44.077,
+"fin": 44.18,
+"pantalla": 8
+},
+{
+"texto": "poco.",
+"inicio": 44.257,
+"fin": 44.718,
+"pantalla": 8
+},
+{
+"texto": "Pregúntate",
+"inicio": 44.795,
+"fin": 45.334,
+"pantalla": 8
+},
+{
+"texto": "a",
+"inicio": 45.372,
+"fin": 45.411,
+"pantalla": 8
+},
+{
+"texto": "dónde",
+"inicio": 45.462,
+"fin": 45.718,
+"pantalla": 8
+},
+{
+"texto": "te",
+"inicio": 45.744,
+"fin": 45.795,
+"pantalla": 8
+},
+{
+"texto": "lleva.",
+"inicio": 45.841,
+"fin": 46.372,
+"pantalla": 8
+},
+{
+"texto": "¿Cuál",
+"inicio": 46.468,
+"fin": 46.718,
+"pantalla": 9
+},
+{
+"texto": "fue",
+"inicio": 46.776,
+"fin": 46.949,
+"pantalla": 9
+},
+{
+"texto": "el",
+"inicio": 46.975,
+"fin": 47.026,
+"pantalla": 9
+},
+{
+"texto": "último",
+"inicio": 47.081,
+"fin": 47.411,
+"pantalla": 9
+},
+{
+"texto": "sí",
+"inicio": 47.462,
+"fin": 47.564,
+"pantalla": 9
+},
+{
+"texto": "chiquito",
+"inicio": 47.615,
+"fin": 48.026,
+"pantalla": 9
+},
+{
+"texto": "que",
+"inicio": 48.064,
+"fin": 48.18,
+"pantalla": 9
+},
+{
+"texto": "diste?",
+"inicio": 48.241,
+"fin": 48.641,
+"pantalla": 9
+}
+]

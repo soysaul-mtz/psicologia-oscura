@@ -1,0 +1,4 @@
+Pon aquí la canción de fondo con el nombre principal.mp3 (o la ruta en "musica" del guion.json).
+No viene en el repo porque es de Artlist con licencia de Saúl: él te la pasa aparte.
+Sin canción, los videos salen solo con voz y efectos de sonido.
+En "musica_inicio" del guion va el segundo de la canción donde empieza (0 si no se sabe).

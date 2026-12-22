@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+herramientas/
+videos/*/salida/*
+!videos/po01-pie-en-la-puerta/salida/hoja_final.jpg
+musica/*.mp3
+musica/*.wav
+musica/*.m4a

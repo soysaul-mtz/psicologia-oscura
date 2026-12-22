@@ -1,0 +1,139 @@
+{
+  "id": "111-te-escucha-tu-celular",
+  "orden": 111,
+  "dia": 7,
+  "serie": "IA y vida diaria",
+  "inv": "H1",
+  "slug": "te-escucha-tu-celular",
+  "titulo": "¿Te escucha tu celular? Encontraron algo peor",
+  "portada": [
+    "¿Te escucha?",
+    "Encontraron algo peor."
+  ],
+  "titulo_solo_portada": true,
+  "reel_normal": true,
+  "musica_inicio": 29.0,
+  "estructura": "alyxia",
+  "protagonista": "un celular en 3D solo, boca arriba, con la pantalla encendida y el puntito del micrófono abajo (sin marca ni logotipo)",
+  "que_busca": "Prueba de estructura (Alyxia): tema que le pasa a cualquiera, arranque con morbo, 75–80 s más despacio, sin giro al negocio ni «sígueme», cierre con pregunta. Meta: números, no filtrar",
+  "pantallas": [
+    {
+      "parte": 1,
+      "voz": "Dijiste «tenis» en voz alta, y al rato te salió un anuncio de tenis. Y juras que tu celular te escucha.",
+      "visual": "PRIMER CUADRO: el celular 3D solo, boca arriba, sin ningún texto. Una onda de voz (sin letras) viaja desde fuera de cuadro hasta el puntito del micrófono; en la pantalla salta un anuncio con un tenis dibujado. Al decir «te escucha», del micrófono salen aros como si oyera.",
+      "textos": []
+    },
+    {
+      "parte": 1,
+      "voz": "Unos investigadores de una universidad de Boston quisieron comprobarlo. Juntaron más de diecisiete mil aplicaciones, y pasaron un año revisando qué mandaba cada una hacia afuera.",
+      "visual": "Los íconos de aplicaciones (cuadritos redondeados con símbolos genéricos, sin logotipos reales) salen del celular y llenan una pared 3D enorme; el contador corre hasta 17,260 y se queda fijo. De cada ícono sale un hilito de datos hacia afuera, y una estación de medición los va revisando uno por uno mientras un año pasa.",
+      "textos": [
+        "17,260 APPS",
+        "1 AÑO"
+      ]
+    },
+    {
+      "parte": 1,
+      "voz": "Buscaban una sola cosa: una aplicación que prendiera el micrófono sin avisarte.",
+      "visual": "Mundo blanco, plano técnico. Corte del celular por la parte de abajo: el micrófono diminuto dentro de su hueco, con una lucecita apagada y un medidor de aguja esperando a que se mueva.",
+      "textos": []
+    },
+    {
+      "parte": 2,
+      "voz": "¿Y sabes cuántas encontraron en toda la prueba? Ninguna.",
+      "visual": "Mundo negro. La pared de íconos: un barrido de luz los recorre todos buscando; ninguno se enciende. El contador de hallazgos se queda en cero.",
+      "textos": [
+        "0"
+      ]
+    },
+    {
+      "parte": 2,
+      "voz": "Pero encontraron otra cosa. Aplicaciones que le tomaban fotos a tu pantalla. Y video. Y se lo mandaban a otra empresa.",
+      "visual": "Vuelve el celular 3D de cerca. Con un destello de obturador, de la pantalla se despega una copia exacta de lo que se ve (una captura) y sale volando; luego otra, y después una tira de película. Todas viajan por un cable hasta un edificio ajeno, lejano, con una sola ventana encendida.",
+      "textos": [
+        "CAPTURA",
+        "VIDEO"
+      ]
+    },
+    {
+      "parte": 2,
+      "voz": "Una era una app para pedir comida. Grababa la pantalla justo donde escribías tus datos.",
+      "visual": "En la pantalla del celular: una app de comida genérica (bolsa de papel, botón de pedir). Un dedo escribe en un campo de formulario y aparece un puntito de grabación que parpadea en la esquina; cada tecla que se hunde sale copiada hacia el cable.",
+      "textos": [
+        "GRABANDO"
+      ]
+    },
+    {
+      "parte": 3,
+      "voz": "O sea: lo que escribes, lo que ves, dónde le picas.",
+      "visual": "Tres piezas grandes, una por frase: un teclado 3D cuyas teclas se hunden solas; un ojo de línea que recorre la pantalla de arriba abajo; y la huella de un dedo que deja marcas de toque sobre un vidrio.",
+      "textos": []
+    },
+    {
+      "parte": 3,
+      "voz": "¿Y entonces por qué te salió el anuncio de tenis? Porque no hace falta oírte. Tu celular ya sabe dónde estuviste, qué buscaste y qué compraste.",
+      "visual": "Mundo blanco. Vuelve el tenis del anuncio con un «?». Tres rastros llegan a él: un mapa con un alfiler y un caminito punteado, una barra de búsqueda con rayitas, y un ticket de compra largo. Los tres se unen en el tenis.",
+      "textos": [
+        "?"
+      ]
+    },
+    {
+      "parte": 3,
+      "voz": "No encontraron que te escuche. Encontraron que te ve escribir.",
+      "visual": "Mundo negro. El celular 3D de frente: el micrófono queda apagado y, en cambio, la pantalla entera se vuelve un ojo que mira hacia el dedo que escribe. Frase del golpe en cursiva.",
+      "textos": [
+        "Te ve escribir."
+      ]
+    },
+    {
+      "parte": 3,
+      "voz": "¿Cuántas aplicaciones tienes abiertas ahorita?",
+      "visual": "El celular 3D con sus aplicaciones abiertas desplegadas en abanico (el carrusel de apps abiertas); en cada tarjeta se abre un ojito, una por una. La pregunta queda escrita en cursiva y se queda en pantalla hasta el final. NO hay botón de seguir.",
+      "textos": [
+        "¿Cuántas tienes abiertas ahorita?"
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "PETS 2018 - Panoptispy: Characterizing Audio and Video Exfiltration from Android Applications (PDF del paper, leído completo)",
+      "url": "https://petsymposium.org/2018/files/papers/issue4/popets-2018-0030.pdf"
+    },
+    {
+      "titulo": "Northeastern Global News - Is your smartphone spying on you? (6 de julio de 2018)",
+      "url": "https://news.northeastern.edu/2018/07/06/is-your-smartphone-spying-on-you/"
+    },
+    {
+      "titulo": "Northeastern Global News - Are your apps spying on you? It depends (5 de septiembre de 2018)",
+      "url": "https://news.northeastern.edu/2018/09/05/are-your-apps-spying-on-you-it-depends/"
+    },
+    {
+      "titulo": "Gizmodo (Kashmir Hill) - These academics spent the last year testing whether your phone is secretly listening to you",
+      "url": "https://gizmodo.com/these-academics-spent-the-last-year-testing-whether-your-phone-is-secretly-listening-to-you-1826961188"
+    },
+    {
+      "titulo": "TechTarget - Researchers discover Android apps spying on users' screens",
+      "url": "https://www.techtarget.com/searchsecurity/news/252444355/Researchers-discover-Android-apps-spying-on-users-screens"
+    }
+  ],
+  "notas": [
+    "Estudio «Panoptispy» (Northeastern University, PETS 2018): 17,260 apps de Android; 9,100 se corrieron en teléfonos reales con un programa automático. Frase de los autores: «no apps appeared to exfiltrate audio in our tests». Cerca de una docena mandaba capturas o video de la pantalla a terceros; GoPuff (comida) mandaba video de la pantalla a Appsee, con el código postal incluido. OJO: los autores NO afirman que el celular nunca escuche (prueba con programa automático, sin cuentas, solo Android, 2018); por eso el guion dice «en toda la prueba» y «no encontraron que te escuche». La frase de «ya sabe dónde estuviste, qué buscaste y qué compraste» es explicación general, no cita del estudio."
+  ],
+  "copy": "¿Tu celular te escucha? Revisaron más de 17 mil aplicaciones para comprobarlo… y encontraron otra cosa.\n\n¿Cuántas apps tienes abiertas ahorita? Te leo.\n\n#inteligenciaartificial #privacidad #celular #tecnologia #datoscuriosos",
+  "notion_id": "428cd1c9-2d93-81f6-8554-d9d31f616c41",
+  "colaboradores": [
+    "sinergeticosjorgeserratos",
+    "sinergeticospodcast",
+    "soysinergetico"
+  ],
+  "zernio": {
+    "video_url": "https://media.zernio.com/temp/1796014725540_fb0e8a3a7c3957a2_111-te-escucha-tu-celular.mp4",
+    "portada_url": "https://media.zernio.com/temp/1796014732774_09ccadad7e086a20_portada.jpg",
+    "instagram_post": "6b0d028e97407ec559f8a0c5",
+    "instagram_estado": "published",
+    "instagram_hora": "ahora",
+    "instagram_url": "https://www.instagram.com/reel/DgWmgfMAwZ6/",
+    "reel_de_prueba": false
+  },
+  "estado": "Publicado"
+}
